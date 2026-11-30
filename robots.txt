@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://papier-clair.pages.dev/sitemap.xml
